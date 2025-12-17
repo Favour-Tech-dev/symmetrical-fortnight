@@ -1,0 +1,457 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+body{
+  line-height: 1.6;
+  width: 100%;
+   font-family: 'Montserrat' ,sans-serif;
+   background-color: antiquewhite;
+}
+ .change1 img{ 
+  width: 50%;
+ position:absolute;
+ top: 0;
+ right:0;
+  min-height: 36rem;
+}  
+.change{ 
+  background-color: white;
+  width: 50%;
+  border: 1px solid white;
+  height:36rem;
+} 
+.lastly, nav{
+display: flex;
+gap: 3em;  
+ z-index: 2;
+margin: .8vw .5vw;
+}
+.lastly a{
+  text-decoration: none;
+  font-size: 1.3vw;
+   box-shadow: 2px 2px 5px 1px gray;
+   /* padding: 3px; */
+  color: rgb(197, 65, 65);
+}
+.lastly h1{
+  font-size: 2.2vw;
+  color: brown;
+  margin: auto .5rem;
+}
+.lastly2{
+  margin:  4vw 1vw;
+}
+.lastly2 h2{
+  font-size: 2.8vw;
+  color: rgb(247, 213, 24);
+}
+.lastly2 p{
+  font-size: 2.2vw;
+  width: 47vw;
+}
+footer{
+    display: flex;
+  }
+.lastly2 a{
+  font-size: 2vw;
+  text-decoration: none;
+  cursor: pointer;
+  color:rgb(212, 137, 45);
+  position: relative;
+  top: 4rem;
+}
+.next2{
+  display: none;
+}
+#next{
+  display: none;
+}
+.next3{
+  display: none;
+}
+.mine{
+  padding: 7px;
+  border-radius: 20rem;
+   box-shadow: 2px 2px 5px 5px wheat;
+}
+.mine2 {
+  padding: 8px;
+  border-radius: 20rem;
+  box-shadow: 2px 2px 5px 5px wheat;
+}
+.mine3{
+  font-size: 2.8vw;
+  margin: 3vw 1vw;
+}
+.mine5{
+  /* border: 1px solid gray; */
+  box-shadow: 2px 2px 10px 7px gray;
+  height: auto;
+  width: 20vw;
+  border-radius: 10px;
+  background-color: white;
+}
+.mine5 p{
+  text-align: center;
+  font-size: 1.2em;
+}
+.mine7 {
+  margin: 2vw auto;
+}
+.mine4{
+  display: flex;
+  gap: 8rem;
+  margin: auto 4rem;
+}
+.mine8 {
+  font-weight: bold;
+}
+.mine9{
+  margin: 8rem auto;
+  text-align: center;
+  font-size: 5em;
+}
+.mine10{
+  display: grid;
+   grid-template-columns:repeat(2, 50%); 
+  gap: 2rem;
+   margin: auto 6rem 3rem 6rem;
+}
+.mine10 img{
+  width: 30rem;
+height: 25rem; 
+border-top-right-radius: 10px;
+border-top-left-radius: 10px;
+
+}
+.mine11{
+  background-color: white;
+   width: 30rem;
+height: 36rem;
+border-radius: 10px;
+}
+.mine11:hover{
+   box-shadow: 2px 2px 10px 5px gray;
+}
+.mine12{
+  font-size: 2em;
+  text-align: center;
+}
+button{
+   font-size: 1.5em;
+  margin: 1rem 4.9em;
+   height: 2.5rem; 
+   background-color: transparent;
+   border-radius: 10px;
+   width: 14rem;
+    background-color: black;
+  color: white;
+border: 1px solid gray;
+}
+button:hover{
+  background-color: transparent;
+  color: black; 
+  transition: 1s;
+}
+.mine13{
+  font-size: 1.5em;
+  text-align:center;
+}
+.mine14{
+  background-color: black;
+  padding: 2rem;
+  color: white;
+  /* margin:  1rem auto; */
+}
+.mine14 a{
+  text-decoration: none;
+  color: white;
+  margin: auto 8rem;
+  font-size: 2em;
+}
+.mine14 a:hover{
+  text-decoration: underline;
+text-decoration-color: rgb(73, 73, 201);
+}
+.mine14 p{
+  text-align: center;
+  margin: 1rem auto;
+}
+@media screen and (max-width: 661px )  {
+nav{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 200px;
+    background-color: black;
+    padding-top: 20px;
+    padding: 2rem;
+    position: fixed;
+    top: 0;
+ left: -250px; 
+transition: left 0.3s ease;
+}
+.lastly a{
+    color: white;
+     font-size: 1.4em;
+     margin-bottom: 3rem;
+}
+#next{
+    display: none;
+}
+#next:checked~nav{
+    left: 0;
+}
+.next2{
+    font-size: 6vw;
+    margin: auto;
+    cursor: pointer;
+    display: flex;
+}
+.next3{
+font-size: 1.5rem;
+align-self: flex-end;
+color: white;
+display: block;
+}
+/* IMAGE */
+.change1 img{ 
+  width: 100%;
+   position: relative; 
+   min-height: 26rem; 
+   
+}  
+.change{
+   width: 100%;
+  border: 1px solid white;
+ 
+}
+.lastly h1{
+  font-size: 6vw
+}
+.lastly2 h2{
+  font-size: 5vw;
+}
+.lastly2 p{
+  font-size: 4vw;
+  width: 90vw;
+  z-index: 1;
+}
+.mine{
+  margin: auto 4vw;
+}
+.mine4{
+  display: grid;
+ justify-content: center; 
+}
+.mine5{
+  width: 50vw;
+}
+.mine10{
+  display: grid;
+   grid-template-columns: 1fr;
+   margin:8vw 10vw;
+}
+.mine10 img{
+  width: 80vw;
+}
+.mine11{
+   width: 80vw;
+}
+.mine12{
+  font-size: 4.9vw;
+}
+.mine13{
+  font-size: 4vw;
+}
+button{
+  width: 35vw;
+  font-size: 4vw;
+}
+footer{
+  display: flex;
+}
+.mine14 a{
+  margin:auto 5vw;
+  font-size: 3.6vw;
+}
+.mine14 p{
+  font-size: 3vw;
+}
+.mine5 p{
+  font-size: 3vw;
+}
+.mine3{
+  font-size: 5vw;
+}
+.mine9{
+  font-size: 10vw;
+}
+}
+@media screen and (max-width: 991px){
+  nav{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 200px;
+    background-color: black;
+    padding-top: 20px;
+    padding: 2rem;
+    position: fixed;
+    top: 0;
+ left: -250px; 
+transition: left 0.3s ease;
+}
+.lastly a{
+    color: white;
+     font-size: 1.4em;
+     margin-bottom: 3rem;
+}
+#next{
+    display: none;
+}
+#next:checked~nav{
+    left: 0;
+}
+.next2{
+    font-size: 6vw;
+    margin: auto;
+    cursor: pointer;
+    display: flex;
+}
+.next3{
+font-size: 1.5rem;
+align-self: flex-end;
+color: white;
+display: block;
+}
+/* IMAGE */
+.change1 img{ 
+  width: 100vw;
+   position: relative; 
+   min-height: 26rem; 
+   
+}  
+.change{
+   width: 100%;
+  border: 1px solid white;
+ 
+}
+.lastly h1{
+  font-size: 6vw
+}
+.lastly2 h2{
+  font-size: 5vw;
+}
+.lastly2 p{
+  font-size: 4vw;
+  width: 90vw;
+  z-index: 1;
+}
+.mine{
+  margin: auto 4vw;
+}
+.mine4{
+  display: grid;
+ justify-content: center; 
+}
+.mine5{
+  width: 50vw;
+  height: 50vh;
+}
+.mine7{
+  width: 2vw;
+}
+
+.mine10{
+  display: grid;
+   grid-template-columns: 1fr;
+   margin:8vw 10vw;
+
+}
+.mine10 img{
+  width: 80vw;
+}
+.mine11{
+   width: 80vw;
+   height: auto;
+}
+.mine12{
+  font-size: 4.9vw;
+}
+.mine13{
+  font-size: 4vw;
+}
+button{
+  width: 35vw;
+  font-size: 4vw;
+}
+footer{
+  display: flex;
+}
+.mine14 a{
+  margin:auto 5vw;
+  font-size: 3.6vw;
+}
+.mine14 p{
+  font-size: 3vw;
+}
+.mine5 p{
+  font-size: 3vw;
+}
+.mine3{
+  font-size: 5vw;
+}
+.mine9{
+  font-size: 10vw;
+}
+
+}
+@media screen and (max-width: 1340px){ 
+  /* IMAGE */
+.change1 img{ 
+  width: 100vw;
+   position: relative; 
+   min-height: 26rem; 
+   
+}  
+.change{
+   width: 100%;
+}
+.lastly a{
+  font-size: 2.2vw;
+  
+}
+.lastly nav{
+  margin: auto 10vw;
+}
+.lastly2 h2{
+   font-size: 6.5vw;
+}
+.lastly2 p{
+  width: 90vw;
+}
+.lastly2 a{
+  margin: auto 2vw;
+}
+.mine5{
+  width: 55vw;
+  height: 40vh;
+}
+.mine10{
+  display: grid;
+   grid-template-columns: repeat(2,50%);
+ margin:  3vw ;
+}
+.mine14 a{
+  margin:auto 5vw;
+  font-size: 3.6vw;
+}
+.mine14 p{
+  font-size: 3vw;
+}
+}
+
+
