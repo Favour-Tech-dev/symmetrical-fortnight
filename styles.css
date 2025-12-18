@@ -183,7 +183,7 @@ text-decoration-color: rgb(73, 73, 201);
 nav{
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    height: 100%;
     width: 200px;
     background-color: black;
     padding-top: 20px;
@@ -225,6 +225,7 @@ display: block;
 }  
 .change{
    width: 100%;
+  height: 55vh;
   border: 1px solid white;
  
 }
@@ -290,11 +291,11 @@ footer{
   font-size: 10vw;
 }
 }
-@media screen and (max-width: 991px){
+@media screen and (max-width: 1025px){
   nav{
     display: flex;
     flex-direction: column;
-    height: 100vh;
+    height: 100%;
     width: 200px;
     background-color: black;
     padding-top: 20px;
@@ -331,12 +332,13 @@ display: block;
 .change1 img{ 
   width: 100vw;
    position: relative; 
-   min-height: 26rem; 
+   min-height: 25vw; 
    
 }  
 .change{
    width: 100%;
   border: 1px solid white;
+   min-height: 15vw;
  
 }
 .lastly h1{
@@ -359,7 +361,7 @@ display: block;
 }
 .mine5{
   width: 50vw;
-  height: 50vh;
+  height: auto;
 }
 .mine7{
   width: 2vw;
@@ -368,7 +370,7 @@ display: block;
 .mine10{
   display: grid;
    grid-template-columns: 1fr;
-   margin:8vw 10vw;
+   /* margin:8vw 10vw; */
 
 }
 .mine10 img{
@@ -407,51 +409,16 @@ footer{
 .mine9{
   font-size: 10vw;
 }
-
 }
-@media screen and (max-width: 1340px){ 
-  /* IMAGE */
-.change1 img{ 
-  width: 100vw;
-   position: relative; 
-   min-height: 26rem; 
-   
-}  
-.change{
-   width: 100%;
-}
-.lastly a{
-  font-size: 2.2vw;
-  
-}
-.lastly nav{
-  margin: auto 10vw;
-}
-.lastly2 h2{
-   font-size: 6.5vw;
-}
-.lastly2 p{
-  width: 90vw;
-}
-.lastly2 a{
-  margin: auto 2vw;
-}
-.mine5{
-  width: 55vw;
-  height: 40vh;
-}
-.mine10{
+@media screen and (min-width: 1026px){
+  .mine7{
+  width: 6rem;
+  }
+  .mine10{
   display: grid;
    grid-template-columns: repeat(2,50%);
- margin:  3vw ;
-}
-.mine14 a{
-  margin:auto 5vw;
-  font-size: 3.6vw;
-}
-.mine14 p{
-  font-size: 3vw;
-}
+    margin:  3vw; 
+
 }
 
-
+}
